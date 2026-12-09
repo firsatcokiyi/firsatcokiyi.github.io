@@ -10229,5 +10229,37 @@
   "media_id": "18119623466335828",
   "permalink": "https://www.instagram.com/p/DgvHZBuCWJw/",
   "story_id": "18101322425398233"
+ },
+ "1506719198": {
+  "date": "2026-12-09",
+  "posted_at": "2026-12-09T21:28:42+03:00",
+  "days": 90,
+  "price": 1633.88,
+  "old_price": 2327.9,
+  "discount": 30,
+  "title": "Mass Effect: The Complete Comics",
+  "category": "Kitap & Ofis",
+  "url": "https://www.amazon.com.tr/dp/1506719198",
+  "thumb": "https://m.media-amazon.com/images/I/81YgYH-T+OL._AC_SL400_.jpg",
+  "post_image": "posts/2026-12-09/1506719198.jpg",
+  "media_id": "17971521501230719",
+  "permalink": "https://www.instagram.com/p/DgvOSvDFuho/",
+  "story_id": "18149351863607730"
+ },
+ "B0G2LNPCP7": {
+  "date": "2026-12-09",
+  "posted_at": "2026-12-09T21:29:23+03:00",
+  "days": 365,
+  "price": 1274.89,
+  "old_price": 1821.27,
+  "discount": 30,
+  "title": "SONOFF SNZB-01M Zigbee 4 Tuşlu Kablosuz Akıllı Buton | SNZB-01M | 16 özel eylemler, Zigbee Binding & TouchLink ışık kontrolü, Home Assistant, SmartThings, hub ile uyumlu",
+  "category": "Ev & Yaşam",
+  "url": "https://www.amazon.com.tr/dp/B0G2LNPCP7",
+  "thumb": "https://m.media-amazon.com/images/I/51dnqLO5q+L._AC_SL400_.jpg",
+  "post_image": "posts/2026-12-09/B0G2LNPCP7.jpg",
+  "media_id": "18145535476617146",
+  "permalink": "https://www.instagram.com/p/DgvOYBIFvF_/",
+  "story_id": "18445299064179724"
  }
 }
