@@ -11105,5 +11105,37 @@
   "media_id": "18120614501613360",
   "permalink": "https://www.instagram.com/p/Dg1qfCOjmUH/",
   "story_id": "18138346970507526"
+ },
+ "6259717423": {
+  "date": "2026-12-12",
+  "posted_at": "2026-12-12T10:30:45+03:00",
+  "days": 90,
+  "price": 220.0,
+  "old_price": 279.5,
+  "discount": 21,
+  "title": "Anne Bana Hikayeni Anlat",
+  "category": "Kitap & Ofis",
+  "url": "https://www.amazon.com.tr/dp/6259717423",
+  "thumb": "https://m.media-amazon.com/images/I/8102nPTnBKL._AC_SL400_.jpg",
+  "post_image": "posts/2026-12-12/6259717423.jpg",
+  "media_id": "18421100500089698",
+  "permalink": "https://www.instagram.com/p/Dg1xYtInEMv/",
+  "story_id": "18365698801173414"
+ },
+ "B0FJ7QCSB8": {
+  "date": "2026-12-12",
+  "posted_at": "2026-12-12T10:31:22+03:00",
+  "days": 365,
+  "price": 1999.5,
+  "old_price": 3999.0,
+  "discount": 50,
+  "title": "Mc Kinley Erkek Kayak Montu Horton Ii",
+  "category": "Moda",
+  "url": "https://www.amazon.com.tr/dp/B0FJ7QCSB8",
+  "thumb": "https://m.media-amazon.com/images/I/61k0kc8eClL._AC_SL400_.jpg",
+  "post_image": "posts/2026-12-12/B0FJ7QCSB8.jpg",
+  "media_id": "18118485137463066",
+  "permalink": "https://www.instagram.com/p/Dg1xdkvnA4n/",
+  "story_id": "17916763338604280"
  }
 }
